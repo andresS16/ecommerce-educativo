@@ -1,2 +1,4 @@
 node_modules/
 .env
+#El git ignore es un archivo de texto que se utiliza para indicar a Git qué archivos o directorios deben ser ignorados en un proyecto. Esto es útil para evitar que archivos temporales, archivos de configuración local, dependencias de terceros u otros archivos no deseados sean incluidos en el control de versiones. Al agregar estos archivos o directorios al archivo .gitignore, Git los ignorará y no los rastreará ni los incluirá en los commits.
+#En este caso, se están ignorando la carpeta node_modules/ que contiene las dependencias del proyecto y el archivo .env que suele contener variables de entorno sensibles como claves de API o configuraciones específicas del entorno de desarrollo. Al incluir estas entradas en el archivo .gitignore, se asegura que estos archivos no sean accidentalmente subidos al repositorio, protegiendo así la seguridad y la integridad del proyecto.(DA 2026)

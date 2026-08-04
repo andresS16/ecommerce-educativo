@@ -37,15 +37,12 @@ nav a{/* 2° */
 .carrusel{
     width: 100%;
     height: 250px;
-
     overflow: hidden;
 }
 
 .slides{
     display: flex;
-
     height: 100%;
-
     transition: transform 0.5s ease;
 }
 
@@ -57,9 +54,7 @@ nav a{/* 2° */
 .slide img{
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
     display: block;
 }
 
@@ -97,14 +92,19 @@ button{/* 2° */
 
 .tarjeta img{/* mejora del home */
     width: 100%;
-
-    height: 300px;
-
+    height:ñ 300px;
     object-fit: cover;
-
     display: block;
-
     margin-bottom: 15px;
+}
+/* eSTIlo De Botones */
+.btn-comprar {
+  display: inline-block;
+  background-color: #0284c7; /* Tu azul */
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;     /* Quita el subrayado */
+  border-radius: 4px;
 }
 
 footer{
