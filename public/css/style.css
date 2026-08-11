@@ -97,14 +97,18 @@ button{/* 2° */
     display: block;
     margin-bottom: 15px;
 }
-/* eSTIlo De Botones */
+/* eSTIlo De Botones 3/8 */
 .btn-comprar {
   display: inline-block;
-  background-color: #0284c7; /* Tu azul */
+  background-color: #0284c7; 
   color: white;
   padding: 8px 16px;
-  text-decoration: none;     /* Quita el subrayado */
+  text-decoration: none;   
   border-radius: 4px;
+}
+/* cuando paso el mouse  por encima */
+.btn-comprar:hover {
+  background-color: #0369a1;
 }
 
 footer{

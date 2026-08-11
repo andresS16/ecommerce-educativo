@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/detalleProducto.css">
+</head>
+<body>
+        <main class="detalle-producto">
+
+    <div class="detalle-imagen">
+        <img src="<%= producto.imagen %>" alt="<%= producto.nombre %>">
+    </div>
+
+    <div class="detalle-info">
+        <h1><%= producto.nombre %></h1>
+
+        <p class="descripcion">
+            <%= producto.descripcion %>
+        </p>
+
+        <p class="precio">
+            $<%= producto.precio %>
+        </p>
+
+        <button>Comprar</button>
+    </div>
+
+</main>
+</body>
+</html>
